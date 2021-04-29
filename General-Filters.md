@@ -7,7 +7,7 @@ Validation is built with two kinds of factories in mind:
 
 Two implementations come out-of-the-box, respectively:
 
-* `FigTree\Validation\RuleFactory` which comes with the default Rule generators.
+* `FigTree\Validation\RuleFactory` which comes with the [default Rule generators](https://github.com/figtree-php/validation/wiki/Rule-Types).
 * `FigTree\Validation\FilterFactory` which creates general purpose Filters.
 
 The `FilterFactory` takes a Rule factory instance and uses it when creating new Filters.
