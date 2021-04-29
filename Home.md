@@ -5,8 +5,9 @@
 
 ## Basic Usage
 
-* General Filters
-* Filter Classes
+* [Rule Types](https://github.com/figtree-php/validation/wiki/Rule-Types)
+* [General Filters](https://github.com/figtree-php/validation/wiki/General-Filters)
+* [Filter Classes](https://github.com/figtree-php/validation/wiki/Filter-Classes)
 
 ## Advanced Usage
 
